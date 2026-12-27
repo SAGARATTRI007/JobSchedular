@@ -1,0 +1,29 @@
+# Maven / Java
+target/
+*.jar
+*.war
+*.ear
+*.class
+.classpath
+.project
+.settings/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Node / React Dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/build/
+npm-debug.log*
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.env
